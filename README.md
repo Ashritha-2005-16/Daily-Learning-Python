@@ -9,7 +9,7 @@ I am learning Python step by step and pushing my practice code here every day.
 | Day |        Date |                                 Topic |
 |-----|       ------|                                -------|
 | 01  | 27 Nov 2026 | for loop and while loop (20 examples) |
-
+| 02  | 30 Nov 2026 |  Python Patterns                      |
 ## Day 01: Loops
 
 ### for loop
@@ -47,3 +47,32 @@ python day01_loops/loops_practice.py
 
 ## Goal
 Learn one new Python topic every day and keep practising.
+## Day 02 - Python Patterns
+
+### 💻 Practice Programs
+
+| S.No | Program |
+|------|---------|
+| 01 | Right-angled Triangle |
+| 02 | Inverted Triangle |
+| 03 | Right-aligned Triangle |
+| 04 | Square Pattern |
+| 05 | Pyramid Pattern |
+| 06 | Diamond Pattern |
+| 07 | Increasing Number Pattern |
+| 08 | Repeated Number Pattern |
+| 09 | Decreasing Number Pattern |
+| 10 | Floyd's Triangle |
+
+### Learning Progress
+- [] Understand nested loops
+- [] Learn star patterns
+- [] Learn number patterns
+- [] Practice 10 pattern programs
+
+### Skills Developed
+- Logical Thinking
+- Nested Loop Implementation
+- Pattern Recognition
+- Python Programming
+
