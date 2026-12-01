@@ -10,6 +10,7 @@ I am learning Python step by step and pushing my practice code here every day.
 |-----|       ------|                                -------|
 | 01  | 27 Nov 2026 | for loop and while loop (20 examples) |
 | 02  | 30 Nov 2026 |  Python Patterns                      |
+| 03  | 01 Dec 2026 | Functions: prime, factorial, palindrome | 
 ## Day 01: Loops
 
 ### for loop
@@ -75,4 +76,28 @@ Learn one new Python topic every day and keep practising.
 - Nested Loop Implementation
 - Pattern Recognition
 - Python Programming
+  
+# Day 3: Functions
+
+Date: 01 Dec 2026
+
+## What I learned
+- Writing functions with `def` and returning values with `return`
+- Using loops inside functions
+- Checking conditions to return `True` or `False`
+
+## Programs
+| Program | Idea |
+|---------|------|
+| Factorial | Multiply all numbers from 1 to n |
+| Prime number | Check divisibility only up to the square root of n |
+| Palindrome | Compare the text with its reverse, ignoring case and spaces |
+
+## How to run
+python functions.py
+
+## Sample output
+factorial(5) = 120
+is_prime(17) = True
+is_palindrome('Madam') = True
 
