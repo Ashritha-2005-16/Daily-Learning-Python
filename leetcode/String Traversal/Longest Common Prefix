@@ -1,0 +1,89 @@
+# Longest Common Prefix (LeetCode 14)
+
+## Problem Statement
+Find the longest common prefix among an array of strings.
+If there is no common prefix, return an empty string.
+
+## Pattern
+- String Traversal
+- Nested Loops
+- Character Comparison
+
+## Example
+
+Input: strs = ["flower", "flow", "flight"]
+
+Output: "fl"
+
+## Approach
+
+1. Check whether the input list is empty.
+2. Initialize an empty string called prefix.
+3. Traverse the first string character by character.
+4. Compare each character with all other strings.
+5. If a mismatch occurs, return the current prefix.
+6. Otherwise, add the matching character to the prefix.
+7. Return the final common prefix.
+
+## Python Solution
+
+class Solution:
+    def longestCommonPrefix(self, strs: list[str]) -> str:
+
+        # Step 1: Check for empty list
+        if not strs:
+            return ""
+
+        # Step 2: Initialize prefix
+        prefix = ""
+
+        # Step 3: Traverse the first string
+        for i in range(len(strs[0])):
+
+            # Step 4: Get current character
+            ch = strs[0][i]
+
+            # Step 5: Compare all strings
+            for word in strs:
+                if i >= len(word) or word[i] != ch:
+                    return prefix
+
+            # Step 6: Add matching character
+            prefix += ch
+
+        # Step 7: Return result
+        return prefix
+
+
+## Dry Run
+
+| Iteration | Index | flower | flow | flight | Prefix |
+|-----------|-------|--------|------|--------|--------|
+| 1 | 0 | f | f | f | f |
+| 2 | 1 | l | l | l | fl |
+| 3 | 2 | o | o | i | Return fl |
+
+Final Output: "fl"
+
+## Real-World Applications
+
+- Search engines: Finding common prefixes for autocomplete.
+- E-commerce: Grouping products with similar starting names.
+- File management: Identifying common filename prefixes.
+- Code editors: Providing variable name suggestions.
+
+## Complexity Analysis
+
+- Character comparison time: O(n × m)
+- Space Complexity: O(m)
+
+Where n is the number of strings and m is the shortest string
+length. Repeated string concatenation may add time overhead.
+
+## Key Learnings
+
+- String traversal using indices.
+- Comparing characters across multiple strings.
+- Using nested for loops.
+- Handling index-out-of-range conditions.
+- Returning results when a mismatch occurs.
