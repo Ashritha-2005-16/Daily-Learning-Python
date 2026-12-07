@@ -1,0 +1,79 @@
+## 28. Find the Index of the First Occurrence in a String
+
+### Pattern
+String Traversal + Substring Matching
+
+### Problem Statement
+Find the starting index of the first occurrence of needle in haystack.
+If needle is not found, return -1.
+
+### Example
+Input: haystack = "sadbutsad", needle = "sad"
+
+Output: 0
+
+### Approach
+1. Find the lengths of both strings.
+2. Traverse all possible starting indices.
+3. Extract a substring using slicing.
+4. Compare the substring with needle.
+5. Return the index if a match is found.
+6. Otherwise, return -1.
+
+### Python Solution
+
+class Solution:
+    def strStr(self, haystack: str, needle: str) -> int:
+
+        # Step 1: Find string lengths
+        n = len(haystack)
+        m = len(needle)
+
+        # Step 2: Traverse the string
+        for i in range(n - m + 1):
+
+            # Step 3: Compare substring
+            if haystack[i:i+m] == needle:
+
+                # Step 4: Return matching index
+                return i
+
+        # Step 5: Return -1 if not found
+        return -1
+
+### Dry Run
+
+Input: haystack = "Cheese Pizza", needle = "Pizza"
+
+| Iteration | Index | Substring | Match |
+|-----------|-------|-----------|-------|
+| 1 | 0 | Chees | False |
+| 2 | 1 | heese | False |
+| 3 | 2 | eese  | False |
+| 4 | 3 | ese P | False |
+| 5 | 4 | se Pi | False |
+| 6 | 5 | e Piz | False |
+| 7 | 6 | Pizza (with leading space, without final a) | False |
+| 8 | 7 | Pizza | True |
+
+Output: 7
+
+### Real-World Applications
+- Food delivery applications: Searching for food items.
+- Shopping applications: Searching for products.
+- Messaging applications: Searching for keywords in messages.
+- Text editors: Finding specific words using Ctrl + F.
+
+### Complexity Analysis
+- Time Complexity: O(n × m)
+- Space Complexity: O(m)
+
+### Key Learnings
+- String traversal
+- String slicing
+- Substring comparison
+- Index-based searching
+- Handling unsuccessful searches
+
+### Problem Link
+https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/
