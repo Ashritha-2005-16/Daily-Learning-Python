@@ -1,0 +1,179 @@
+MODULE 2: SCOPE, ARGS AND KWARGS
+
+1. Sum Any Count of Numbers
+Real-world example: Swiggy food order bill
+
+# Accept multiple positional arguments
+def total_bill(*args):
+
+    # Calculate the total bill
+    return sum(args)
+
+print(total_bill(250, 200, 50))
+print(total_bill(100, 200))
+
+Output:
+500
+300
+
+-------------------------------------------------------
+
+2. Print Keyword Arguments
+Real-world example: Instagram user profile
+
+# Accept multiple keyword arguments
+def profile(**kwargs):
+
+    # Traverse each key-value pair
+    for key, value in kwargs.items():
+        print(key, ":", value)
+
+profile(name="Ashritha",
+        city="Hyderabad",
+        skill="Python",
+        education="B.Tech")
+
+Output:
+name : Ashritha
+city : Hyderabad
+skill : Python
+education : B.Tech
+
+-------------------------------------------------------
+
+3. Local and Global Variables
+Real-world example: E-commerce shopping discount
+
+# Define a global variable
+discount = 10
+
+def shoes():
+
+    # Define a local variable
+    price = 1000
+
+    # Calculate the final price
+    final_price = price - (price * discount / 100)
+
+    return final_price
+
+print(shoes())
+print(discount)
+
+Output:
+900.0
+10
+
+# Modify a global variable
+def update_discount():
+    global discount
+    discount = 20
+
+update_discount()
+print(discount)
+
+Output: 20
+
+-------------------------------------------------------
+
+4. Unpack a List into a Function Call
+Real-world example: Student marks calculation
+
+# Define a function with three parameters
+def total_marks(a, b, c):
+
+    # Calculate the total using sum()
+    return sum([a, b, c])
+
+# Store marks in a list
+marks = [70, 80, 90]
+
+# Unpack list elements into individual arguments
+print(total_marks(*marks))
+
+Output: 240
+
+-------------------------------------------------------
+
+5. Average with *args and Empty Input Handling
+Real-world example: Restaurant customer ratings
+
+# Accept any number of ratings
+def average_rating(*args):
+
+    # Handle empty input
+    if len(args) == 0:
+        return "No ratings available"
+
+    # Calculate the average
+    return sum(args) / len(args)
+
+print(average_rating(5, 4, 3, 5, 4))
+print(average_rating())
+
+Output:
+4.2
+No ratings available
+
+-------------------------------------------------------
+
+6. Build a Profile Dictionary from kwargs
+Real-world example: LinkedIn professional profile
+
+# Accept multiple keyword arguments
+def build_profile(**kwargs):
+
+    # Return the dictionary
+    return kwargs
+
+profile = build_profile(
+    name="Ashritha",
+    education="B.Tech",
+    skill="Python",
+    city="Hyderabad"
+)
+
+print(profile)
+
+Output:
+{'name': 'Ashritha', 'education': 'B.Tech',
+ 'skill': 'Python', 'city': 'Hyderabad'}
+
+-------------------------------------------------------
+
+7. Counter Using Nonlocal
+Real-world example: Instagram reel view counter
+
+# Define the outer function
+def reel_counter():
+
+    # Initialize the count
+    count = 0
+
+    # Define the inner function
+    def view():
+
+        # Access the enclosing function variable
+        nonlocal count
+
+        # Increase the view count
+        count += 1
+
+        return count
+
+    # Return the inner function
+    return view
+
+# Create a counter
+reel = reel_counter()
+
+# Register views
+print(reel())
+print(reel())
+print(reel())
+
+Output:
+1
+2
+3
+
