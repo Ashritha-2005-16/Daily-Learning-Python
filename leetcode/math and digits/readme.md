@@ -40,5 +40,3 @@
 Building strong programming fundamentals and improving
 problem-solving skills through consistent daily practice
 to become a skilled Software Engineer and AI Engineer.
-
-> Consistency over perfection. Every line of code is a step forward.
