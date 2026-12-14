@@ -1,10 +1,4 @@
-# Daily Learning Progress – 11 December 2026
-
-## Python Programming
-- Practiced recursion and function calls.
-- Understood base cases and recursive cases.
-- Improved logical thinking and problem-solving skills.
-- Organized Python concepts into individual practice modules.
+# Daily Learning Progress – 14 December 2026
 
 ## Data Structures and Algorithms (DSA)
 
@@ -13,30 +7,35 @@
 - Modulo operator
 - Loop traversal
 - List operations
-- Real-world applications
 
-### 2. Roman to Integer – LeetCode 13
-- String traversal
-- Dictionary mapping
-- Index-based comparison
-- Addition and subtraction logic
-- Step-by-step iteration analysis
+### 2. Palindrome Number – LeetCode 9
+- Maths and Digit Manipulation
+- Extracting digits
+- Reversing a number
+- Comparing original and reversed numbers
 
-### Complexity Analysis
-| Problem          | Time Complexity | Space Complexity* |
-| Fizz Buzz         |           O(n)  |              O(n) |
-| Roman to Integer |            O(n) |              O(1) |     
+### 3. Reverse Integer – LeetCode 7
+- Maths and Digit Manipulation
+- Modulo and floor division
+- Handling negative numbers
+- Handling 32-bit integer overflow
 
+## Complexity Analysis
+
+| Problem           | Time Complexity | Space Complexity |
+| Fizz Buzz         | O(n)            |             O(n) |
+| Palindrome Number | O(log n)        |             O(1) |
+| Reverse Integer   | O(log n)        |             O(1) |
 
 ## Learning Highlights
-- Understanding logic instead of memorizing code.
-- Practicing coding problems independently.
-- Analyzing code using dry-run and iteration tables.
-- Connecting programming concepts with real-world applications.
-- Maintaining structured notes and practice files.
 
+- Strengthened mathematical and logical thinking.
+- Practiced digit manipulation using arithmetic operators.
+- Improved problem-solving and complexity analysis skills.
+- Organized LeetCode solutions into individual Python files.
 
 ## My Goal
+
 Building strong programming fundamentals and improving
 problem-solving skills through consistent daily practice
 to become a skilled Software Engineer and AI Engineer.
