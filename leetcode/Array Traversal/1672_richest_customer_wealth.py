@@ -1,11 +1,11 @@
-# LeetCode 1672 - Richest Customer Wealth
-# Reference solution | Time: O(m*n) | Extra space: O(1)
-
 class Solution:
     def maximumWealth(self, accounts: list[list[int]]) -> int:
+        # Step 1: Initialize maximum wealth
         richest = 0
+        # Step 2: Calculate each customer's wealth
         for customer in accounts:
-            # Sum the balances for each customer.
             wealth = sum(customer)
+            # Step 3: Update maximum wealth
             richest = max(richest, wealth)
+        # Step 4: Return maximum wealth
         return richest

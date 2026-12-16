@@ -1,15 +1,15 @@
-# LeetCode 485 - Max Consecutive Ones
-# Reference solution | Time: O(n) | Extra space: O(1)
-
 class Solution:
     def findMaxConsecutiveOnes(self, nums: list[int]) -> int:
+        # Step 1: Initialize counters
         count = 0
-        max_count = 0
+        maximum = 0
+        # Step 2: Traverse the array
         for num in nums:
-            # Count consecutive ones; reset when a zero appears.
+            # Step 3: Count consecutive ones
             if num == 1:
                 count += 1
-                max_count = max(max_count, count)
+                maximum = max(maximum, count)
+            # Step 4: Reset count when zero appears
             else:
                 count = 0
-        return max_count
+        return maximum

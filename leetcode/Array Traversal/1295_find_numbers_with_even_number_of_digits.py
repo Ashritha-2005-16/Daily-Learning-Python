@@ -1,12 +1,10 @@
-# LeetCode 1295 - Find Numbers with Even Number of Digits
-# Reference solution | Time: O(n * d) | Extra space: O(d)
-# d is the maximum number of digits.
-
 class Solution:
     def findNumbers(self, nums: list[int]) -> int:
+        # Step 1: Initialize count
         count = 0
+        # Step 2: Traverse each number
         for num in nums:
-            # Check whether the digit count is even.
+            # Step 3: Check even number of digits
             if len(str(num)) % 2 == 0:
                 count += 1
         return count
